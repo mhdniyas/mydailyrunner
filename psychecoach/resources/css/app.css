@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neon-purple: #b0fb5d; /* Actually, let's use a custom palette */
+  --color-cyber-black: #050505;
+  --color-glass-white: rgba(255, 255, 255, 0.05);
+}
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-white font-sans antialiased;
+    background: radial-gradient(circle at top center, #1e1b4b, #020617);
+    min-h-screen: 100vh;
+  }
+}
+
+.glass-card {
+  @apply backdrop-blur-xl bg-white/5 border border-white/10 shadow-2xl rounded-2xl;
+}
+
+.neon-glow {
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.3);
+}
+
+.input-futuristic {
+  @apply w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 transition-all;
+}
+
+.btn-primary {
+  @apply w-full bg-gradient-to-r from-violet-600 to-indigo-600 hover:from-violet-500 hover:to-indigo-500 text-white font-bold py-3 px-6 rounded-xl shadow-lg transform active:scale-95 transition-all;
+}
